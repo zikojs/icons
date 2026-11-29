@@ -15,6 +15,6 @@
     "@zikojs/fa": "workspace:*",
     "@zikojs/feather-icons": "workspace:*",
     "@zikojs/lucide": "workspace:*",
-    "ziko": "2.0.0-rc.12"
+    "ziko": "catalog:"
   }
 }
