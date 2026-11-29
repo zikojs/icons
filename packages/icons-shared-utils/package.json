@@ -2,7 +2,7 @@
   "name": "@zikojs/icons-shared-utils",
   "version": "0.1.0",
   "description": "",
-  "private": "true",
+  "private": true,
   "keywords": [
     "zikojs",
     "lucide",
